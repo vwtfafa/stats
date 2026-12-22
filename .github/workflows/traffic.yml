@@ -1,0 +1,37 @@
+name: Collect GitHub traffic
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: traffic-collector
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Collect traffic snapshots
+        env:
+          GH_TRAFFIC_TOKEN: ${{ secrets.GH_TRAFFIC_TOKEN }}
+          GITHUB_OWNER: vwtfafa
+        run: |
+          if [ -z "$GH_TRAFFIC_TOKEN" ]; then
+            echo "::error::Repository secret GH_TRAFFIC_TOKEN is missing."
+            exit 1
+          fi
+          python3 scripts/collect_traffic.py
+      - name: Commit updated traffic data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/traffic.json
+          if git diff --cached --quiet; then
+            echo "No traffic changes."
+          else
+            git commit -m "chore: update GitHub traffic data"
+            git push
+          fi
