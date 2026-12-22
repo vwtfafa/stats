@@ -19,7 +19,7 @@ jobs:
       GIT_DEFAULT_HASH: sha256
     steps:
       - name: Checkout current main branch
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           ref: main
           fetch-depth: 0
