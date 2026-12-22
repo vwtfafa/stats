@@ -8,6 +8,7 @@ TOKEN = os.environ["GH_TRAFFIC_TOKEN"]
 OWNER = os.environ.get("GITHUB_OWNER", "vwtfafa")
 API = "https://api.github.com"
 HEADERS = {"Authorization": f"Bearer {TOKEN}", "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
+EMPTY = {"views": 0, "unique_views": 0, "clones": 0, "unique_cloners": 0}
 
 def get(url):
     req = urllib.request.Request(url, headers=HEADERS)
@@ -32,13 +33,16 @@ def day_key(timestamp):
 
 path=Path("data/traffic.json")
 old=json.loads(path.read_text()) if path.exists() else {}
-history=old.get("repositories",[])
-by_name={r["name"]:r for r in history}
+by_name={r["name"]:r for r in old.get("repositories",[])}
 private_daily=old.get("private_aggregate",{})
 private_repo_count=0
 repos=pages(f"{API}/user/repos?per_page=100&affiliation=owner&sort=full_name")
 today=datetime.now(timezone.utc).date()
 cutoff=(today-timedelta(days=400)).isoformat()
+# Replace the rolling 14-day window on every run instead of adding it twice.
+for offset in range(14):
+    d=(today-timedelta(days=offset)).isoformat()
+    private_daily[d]=dict(EMPTY)
 
 for repo in repos:
     if repo.get("owner",{}).get("login","").lower()!=OWNER.lower():
@@ -54,10 +58,10 @@ for repo in repos:
     if is_private:
         private_repo_count += 1
         for item in views:
-            d=day_key(item["timestamp"]); row=private_daily.setdefault(d,{"views":0,"unique_views":0,"clones":0,"unique_cloners":0})
+            d=day_key(item["timestamp"]); row=private_daily.setdefault(d,dict(EMPTY))
             row["views"] += int(item.get("count",0)); row["unique_views"] += int(item.get("uniques",0))
         for item in clones:
-            d=day_key(item["timestamp"]); row=private_daily.setdefault(d,{"views":0,"unique_views":0,"clones":0,"unique_cloners":0})
+            d=day_key(item["timestamp"]); row=private_daily.setdefault(d,dict(EMPTY))
             row["clones"] += int(item.get("count",0)); row["unique_cloners"] += int(item.get("uniques",0))
     else:
         row=by_name.setdefault(repo["name"],{"name":repo["name"],"url":repo["html_url"],"views":{},"clones":{}})
