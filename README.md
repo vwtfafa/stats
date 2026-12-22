@@ -8,6 +8,7 @@ A GitHub Pages dashboard for **vwtfafa**. It collects repository traffic and dai
 - Repository growth: stars, forks, watchers, open issues
 - Coding: daily commit count per repository
 - Releases: release count and total asset downloads
+- Community and CI: contributors, recent workflow runs, successful/failed runs, and cumulative runtime
 - Languages: bytes per language, aggregated across repositories
 - Repository metadata: size, default branch, archived status, creation/update timestamps
 - Dashboard: 7/30/90/365-day traffic and star history, repository leaderboard, language breakdown, private/public aggregate totals
@@ -22,6 +23,7 @@ Daily snapshots are retained for 400 days. Historical data starts when the colle
    - **Administration: Read-only** (required for repository traffic endpoints)
    - **Contents: Read-only** (commits and releases)
    - **Issues: Read-only** (issue metadata)
+   - **Actions: Read-only** (workflow-run statistics)
    - **Metadata: Read-only** (repository metadata; usually enabled automatically)
 4. In this repository, open **Settings → Secrets and variables → Actions → New repository secret** and add:
    - Name: `GH_TRAFFIC_TOKEN`
