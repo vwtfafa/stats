@@ -52,6 +52,12 @@ for repo in repos:
     except Exception:releases=[]
     downloads=sum(safe_int(a.get("download_count")) for rel in releases for a in rel.get("assets",[]))
     try:
+        contributor_count=len(pages(f"{API}/repos/{full}/contributors?per_page=100"))
+    except Exception:contributor_count=0
+    try:
+        runs=get(f"{API}/repos/{full}/actions/runs?per_page=100").get("workflow_runs",[])
+    except Exception:runs=[]
+    try:
         commits=pages(f"{API}/repos/{full}/commits?since={yesterday}T00:00:00Z&per_page=100")
         commit_count=len(commits)
     except Exception:commit_count=0
