@@ -8,7 +8,7 @@ TOKEN=os.environ["GH_TRAFFIC_TOKEN"]
 OWNER=os.environ.get("GITHUB_OWNER","vwtfafa")
 API="https://api.github.com"
 HEADERS={"Authorization":f"Bearer {TOKEN}","Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"}
-EMPTY={"views":0,"unique_views":0,"clones":0,"unique_cloners":0,"stars":0,"forks":0,"watchers":0,"open_issues":0,"commits":0,"releases":0,"release_downloads":0}
+EMPTY={"views":0,"unique_views":0,"clones":0,"unique_cloners":0,"stars":0,"forks":0,"watchers":0,"open_issues":0,"commits":0,"releases":0,"release_downloads":0,"contributors":0,"workflow_runs":0,"workflow_success":0,"workflow_failures":0,"workflow_seconds":0}
 def get(url):
     req=urllib.request.Request(url,headers=HEADERS)
     with urllib.request.urlopen(req,timeout=30) as r:return json.load(r)
@@ -55,7 +55,7 @@ for repo in repos:
         commits=pages(f"{API}/repos/{full}/commits?since={yesterday}T00:00:00Z&per_page=100")
         commit_count=len(commits)
     except Exception:commit_count=0
-    values={"stars":safe_int(repo.get("stargazers_count")),"forks":safe_int(repo.get("forks_count")),"watchers":safe_int(repo.get("subscribers_count")),"open_issues":safe_int(repo.get("open_issues_count")),"commits":commit_count,"releases":len(releases),"release_downloads":downloads}
+    values={"stars":safe_int(repo.get("stargazers_count")),"forks":safe_int(repo.get("forks_count")),"watchers":safe_int(repo.get("subscribers_count")),"open_issues":safe_int(repo.get("open_issues_count")),"commits":commit_count,"releases":len(releases),"release_downloads":downloads,"contributors":contributor_count,"workflow_runs":len(runs),"workflow_success":sum(1 for x in runs if x.get("conclusion")=="success"),"workflow_failures":sum(1 for x in runs if x.get("conclusion") in ("failure","timed_out","action_required")),"workflow_seconds":sum(max(0,(datetime.fromisoformat(x["updated_at"].replace("Z","+00:00"))-datetime.fromisoformat(x["created_at"].replace("Z","+00:00"))).total_seconds()) for x in runs if x.get("updated_at") and x.get("created_at"))}
     target=private_totals if private else public_totals
     for k,v in values.items():target[k]+=v
     for name,bytes_count in lang.items():languages[name]=languages.get(name,0)+safe_int(bytes_count)
