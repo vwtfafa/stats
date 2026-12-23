@@ -75,6 +75,9 @@ for repo in repos:
             row["clones"]+=safe_int(item.get("count"));row["unique_cloners"]+=safe_int(item.get("uniques"))
     else:
         row=by_name.setdefault(repo["name"],{"name":repo["name"],"url":repo["html_url"],"views":{},"clones":{},"history":{}})
+        row.setdefault("views", {})
+        row.setdefault("clones", {})
+        row.setdefault("history", {})
         row["url"]=repo["html_url"]
         row["current"]=values|{"language_bytes":lang,"size_kb":safe_int(repo.get("size")),"default_branch":repo.get("default_branch"),"archived":bool(repo.get("archived")),"created_at":repo.get("created_at"),"updated_at":repo.get("updated_at")}
         row["history"][date]=values
