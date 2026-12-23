@@ -1,6 +1,6 @@
 {
   "owner": "vwtfafa",
-  "updated_at": "2026-12-22T21:14:22.997612+00:00",
+  "updated_at": "2026-12-23T11:47:03.318180+00:00",
   "repositories": [
     {
       "name": "bindings",
@@ -61,6 +61,10 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones": {
@@ -119,7 +123,54 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
+      },
+      "history": {
+        "2026-12-23": {
+          "stars": 0,
+          "forks": 2,
+          "watchers": 0,
+          "open_issues": 0,
+          "commits": 0,
+          "releases": 0,
+          "release_downloads": 0,
+          "contributors": 151,
+          "workflow_runs": 5,
+          "workflow_success": 0,
+          "workflow_failures": 5,
+          "workflow_seconds": 964.0
+        }
+      },
+      "current": {
+        "stars": 0,
+        "forks": 2,
+        "watchers": 0,
+        "open_issues": 0,
+        "commits": 0,
+        "releases": 0,
+        "release_downloads": 0,
+        "contributors": 151,
+        "workflow_runs": 5,
+        "workflow_success": 0,
+        "workflow_failures": 5,
+        "workflow_seconds": 964.0,
+        "language_bytes": {
+          "C++": 22095962,
+          "Java": 230276,
+          "CMake": 18828,
+          "JavaScript": 12936,
+          "Python": 12020,
+          "Batchfile": 260
+        },
+        "size_kb": 72271,
+        "default_branch": "main",
+        "archived": false,
+        "created_at": "2026-10-19T11:47:27Z",
+        "updated_at": "2026-10-20T11:42:13Z"
       }
     },
     {
@@ -181,6 +232,10 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones": {
@@ -239,7 +294,49 @@
         "2026-12-21": {
           "count": 2,
           "uniques": 2
+        },
+        "2026-12-22": {
+          "count": 1,
+          "uniques": 1
         }
+      },
+      "history": {
+        "2026-12-23": {
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 3,
+          "commits": 0,
+          "releases": 0,
+          "release_downloads": 0,
+          "contributors": 2,
+          "workflow_runs": 0,
+          "workflow_success": 0,
+          "workflow_failures": 0,
+          "workflow_seconds": 0
+        }
+      },
+      "current": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 3,
+        "commits": 0,
+        "releases": 0,
+        "release_downloads": 0,
+        "contributors": 2,
+        "workflow_runs": 0,
+        "workflow_success": 0,
+        "workflow_failures": 0,
+        "workflow_seconds": 0,
+        "language_bytes": {
+          "Java": 4250
+        },
+        "size_kb": 55,
+        "default_branch": "master",
+        "archived": false,
+        "created_at": "2025-10-12T15:43:13Z",
+        "updated_at": "2025-10-27T17:08:57Z"
       }
     },
     {
@@ -301,6 +398,10 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones": {
@@ -359,7 +460,50 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
+      },
+      "history": {
+        "2026-12-23": {
+          "stars": 0,
+          "forks": 1,
+          "watchers": 0,
+          "open_issues": 0,
+          "commits": 0,
+          "releases": 0,
+          "release_downloads": 0,
+          "contributors": 1,
+          "workflow_runs": 12,
+          "workflow_success": 2,
+          "workflow_failures": 9,
+          "workflow_seconds": 4266.0
+        }
+      },
+      "current": {
+        "stars": 0,
+        "forks": 1,
+        "watchers": 0,
+        "open_issues": 0,
+        "commits": 0,
+        "releases": 0,
+        "release_downloads": 0,
+        "contributors": 1,
+        "workflow_runs": 12,
+        "workflow_success": 2,
+        "workflow_failures": 9,
+        "workflow_seconds": 4266.0,
+        "language_bytes": {
+          "C++": 20556,
+          "CMake": 625
+        },
+        "size_kb": 1955,
+        "default_branch": "main",
+        "archived": false,
+        "created_at": "2026-10-19T11:39:31Z",
+        "updated_at": "2026-10-19T11:39:31Z"
       }
     },
     {
@@ -421,6 +565,10 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones": {
@@ -479,7 +627,49 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 2,
+          "uniques": 2
         }
+      },
+      "history": {
+        "2026-12-23": {
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 12,
+          "commits": 0,
+          "releases": 1,
+          "release_downloads": 5,
+          "contributors": 2,
+          "workflow_runs": 14,
+          "workflow_success": 10,
+          "workflow_failures": 4,
+          "workflow_seconds": 562.0
+        }
+      },
+      "current": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 12,
+        "commits": 0,
+        "releases": 1,
+        "release_downloads": 5,
+        "contributors": 2,
+        "workflow_runs": 14,
+        "workflow_success": 10,
+        "workflow_failures": 4,
+        "workflow_seconds": 562.0,
+        "language_bytes": {
+          "Java": 69688
+        },
+        "size_kb": 149,
+        "default_branch": "master",
+        "archived": false,
+        "created_at": "2025-10-28T17:20:18Z",
+        "updated_at": "2026-02-11T18:31:51Z"
       }
     },
     {
@@ -541,6 +731,10 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones": {
@@ -599,7 +793,53 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
+      },
+      "history": {
+        "2026-12-23": {
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 0,
+          "commits": 0,
+          "releases": 0,
+          "release_downloads": 0,
+          "contributors": 120,
+          "workflow_runs": 3,
+          "workflow_success": 1,
+          "workflow_failures": 2,
+          "workflow_seconds": 6553.0
+        }
+      },
+      "current": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "commits": 0,
+        "releases": 0,
+        "release_downloads": 0,
+        "contributors": 120,
+        "workflow_runs": 3,
+        "workflow_success": 1,
+        "workflow_failures": 2,
+        "workflow_seconds": 6553.0,
+        "language_bytes": {
+          "C++": 12390860,
+          "CMake": 68791,
+          "GLSL": 2950,
+          "Nix": 2471,
+          "C": 2142
+        },
+        "size_kb": 60248,
+        "default_branch": "main",
+        "archived": false,
+        "created_at": "2026-11-23T14:38:38Z",
+        "updated_at": "2026-11-24T13:39:33Z"
       }
     },
     {
@@ -661,6 +901,10 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones": {
@@ -719,7 +963,64 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
+      },
+      "history": {
+        "2026-12-23": {
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 0,
+          "commits": 0,
+          "releases": 1,
+          "release_downloads": 11,
+          "contributors": 312,
+          "workflow_runs": 14,
+          "workflow_success": 12,
+          "workflow_failures": 2,
+          "workflow_seconds": 14926.0
+        }
+      },
+      "current": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "commits": 0,
+        "releases": 1,
+        "release_downloads": 11,
+        "contributors": 312,
+        "workflow_runs": 14,
+        "workflow_success": 12,
+        "workflow_failures": 2,
+        "workflow_seconds": 14926.0,
+        "language_bytes": {
+          "C++": 45079185,
+          "Kotlin": 1353820,
+          "Python": 738920,
+          "CMake": 392790,
+          "Go": 144991,
+          "GLSL": 135360,
+          "Shell": 103235,
+          "NASL": 75972,
+          "Assembly": 23497,
+          "PowerShell": 7264,
+          "Perl": 5666,
+          "JavaScript": 3746,
+          "Rust": 1653,
+          "Nix": 1474,
+          "C": 979,
+          "Dockerfile": 687
+        },
+        "size_kb": 196017,
+        "default_branch": "nx2",
+        "archived": false,
+        "created_at": "2026-11-10T14:10:49Z",
+        "updated_at": "2026-11-25T12:57:29Z"
       }
     },
     {
@@ -781,6 +1082,10 @@
         "2026-12-21": {
           "count": 6,
           "uniques": 3
+        },
+        "2026-12-22": {
+          "count": 20,
+          "uniques": 6
         }
       },
       "clones": {
@@ -839,7 +1144,50 @@
         "2026-12-21": {
           "count": 5,
           "uniques": 3
+        },
+        "2026-12-22": {
+          "count": 4,
+          "uniques": 3
         }
+      },
+      "history": {
+        "2026-12-23": {
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 7,
+          "commits": 0,
+          "releases": 17,
+          "release_downloads": 74,
+          "contributors": 3,
+          "workflow_runs": 100,
+          "workflow_success": 85,
+          "workflow_failures": 7,
+          "workflow_seconds": 37308.0
+        }
+      },
+      "current": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 7,
+        "commits": 0,
+        "releases": 17,
+        "release_downloads": 74,
+        "contributors": 3,
+        "workflow_runs": 100,
+        "workflow_success": 85,
+        "workflow_failures": 7,
+        "workflow_seconds": 37308.0,
+        "language_bytes": {
+          "Java": 763600,
+          "mcfunction": 4407
+        },
+        "size_kb": 1860,
+        "default_branch": "master",
+        "archived": false,
+        "created_at": "2025-10-12T15:26:06Z",
+        "updated_at": "2026-12-01T17:13:28Z"
       }
     },
     {
@@ -901,6 +1249,10 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones": {
@@ -959,7 +1311,49 @@
         "2026-12-21": {
           "count": 9,
           "uniques": 8
+        },
+        "2026-12-22": {
+          "count": 4,
+          "uniques": 2
         }
+      },
+      "history": {
+        "2026-12-23": {
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 8,
+          "commits": 0,
+          "releases": 3,
+          "release_downloads": 0,
+          "contributors": 3,
+          "workflow_runs": 100,
+          "workflow_success": 98,
+          "workflow_failures": 0,
+          "workflow_seconds": 10703.0
+        }
+      },
+      "current": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 8,
+        "commits": 0,
+        "releases": 3,
+        "release_downloads": 0,
+        "contributors": 3,
+        "workflow_runs": 100,
+        "workflow_success": 98,
+        "workflow_failures": 0,
+        "workflow_seconds": 10703.0,
+        "language_bytes": {
+          "Java": 57652
+        },
+        "size_kb": 337,
+        "default_branch": "main",
+        "archived": false,
+        "created_at": "2026-08-21T12:20:33Z",
+        "updated_at": "2026-10-19T16:27:45Z"
       }
     },
     {
@@ -1021,6 +1415,10 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones": {
@@ -1079,7 +1477,54 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
+      },
+      "history": {
+        "2026-12-23": {
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 0,
+          "commits": 0,
+          "releases": 0,
+          "release_downloads": 0,
+          "contributors": 103,
+          "workflow_runs": 4,
+          "workflow_success": 2,
+          "workflow_failures": 0,
+          "workflow_seconds": 697.0
+        }
+      },
+      "current": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "commits": 0,
+        "releases": 0,
+        "release_downloads": 0,
+        "contributors": 103,
+        "workflow_runs": 4,
+        "workflow_success": 2,
+        "workflow_failures": 0,
+        "workflow_seconds": 697.0,
+        "language_bytes": {
+          "C#": 22135922,
+          "Python": 98122,
+          "JavaScript": 24977,
+          "CSS": 22410,
+          "HTML": 12808,
+          "Shell": 2799
+        },
+        "size_kb": 44406,
+        "default_branch": "main",
+        "archived": false,
+        "created_at": "2026-11-24T12:39:11Z",
+        "updated_at": "2026-11-25T12:56:38Z"
       }
     },
     {
@@ -1141,6 +1586,10 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones": {
@@ -1199,7 +1648,49 @@
         "2026-12-21": {
           "count": 10,
           "uniques": 6
+        },
+        "2026-12-22": {
+          "count": 1,
+          "uniques": 1
         }
+      },
+      "history": {
+        "2026-12-23": {
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 5,
+          "commits": 0,
+          "releases": 8,
+          "release_downloads": 13,
+          "contributors": 3,
+          "workflow_runs": 100,
+          "workflow_success": 97,
+          "workflow_failures": 3,
+          "workflow_seconds": 5112.0
+        }
+      },
+      "current": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 5,
+        "commits": 0,
+        "releases": 8,
+        "release_downloads": 13,
+        "contributors": 3,
+        "workflow_runs": 100,
+        "workflow_success": 97,
+        "workflow_failures": 3,
+        "workflow_seconds": 5112.0,
+        "language_bytes": {
+          "Java": 163882
+        },
+        "size_kb": 544,
+        "default_branch": "master",
+        "archived": false,
+        "created_at": "2025-10-04T06:54:43Z",
+        "updated_at": "2026-10-03T09:23:17Z"
       }
     },
     {
@@ -1259,8 +1750,8 @@
           "uniques": 0
         },
         "2026-12-22": {
-          "count": 0,
-          "uniques": 0
+          "count": 88,
+          "uniques": 1
         }
       },
       "clones": {
@@ -1317,9 +1808,48 @@
           "uniques": 0
         },
         "2026-12-22": {
-          "count": 0,
-          "uniques": 0
+          "count": 60,
+          "uniques": 20
         }
+      },
+      "history": {
+        "2026-12-23": {
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 3,
+          "commits": 27,
+          "releases": 0,
+          "release_downloads": 0,
+          "contributors": 3,
+          "workflow_runs": 14,
+          "workflow_success": 8,
+          "workflow_failures": 3,
+          "workflow_seconds": 872.0
+        }
+      },
+      "current": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 3,
+        "commits": 27,
+        "releases": 0,
+        "release_downloads": 0,
+        "contributors": 3,
+        "workflow_runs": 14,
+        "workflow_success": 8,
+        "workflow_failures": 3,
+        "workflow_seconds": 872.0,
+        "language_bytes": {
+          "HTML": 10832,
+          "Python": 3717
+        },
+        "size_kb": 59,
+        "default_branch": "main",
+        "archived": false,
+        "created_at": "2026-12-22T21:01:12Z",
+        "updated_at": "2026-12-22T21:04:19Z"
       }
     },
     {
@@ -1381,6 +1911,10 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones": {
@@ -1439,7 +1973,51 @@
         "2026-12-21": {
           "count": 4,
           "uniques": 1
+        },
+        "2026-12-22": {
+          "count": 1,
+          "uniques": 1
         }
+      },
+      "history": {
+        "2026-12-23": {
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 1,
+          "commits": 0,
+          "releases": 1,
+          "release_downloads": 6,
+          "contributors": 62,
+          "workflow_runs": 53,
+          "workflow_success": 43,
+          "workflow_failures": 10,
+          "workflow_seconds": 13093.0
+        }
+      },
+      "current": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 1,
+        "commits": 0,
+        "releases": 1,
+        "release_downloads": 6,
+        "contributors": 62,
+        "workflow_runs": 53,
+        "workflow_success": 43,
+        "workflow_failures": 10,
+        "workflow_seconds": 13093.0,
+        "language_bytes": {
+          "Python": 511379,
+          "Batchfile": 3454,
+          "Shell": 2239
+        },
+        "size_kb": 1635,
+        "default_branch": "master",
+        "archived": false,
+        "created_at": "2026-11-15T11:10:20Z",
+        "updated_at": "2026-11-29T12:44:21Z"
       }
     },
     {
@@ -1501,6 +2079,10 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 10,
+          "uniques": 1
         }
       },
       "clones": {
@@ -1559,7 +2141,49 @@
         "2026-12-21": {
           "count": 14,
           "uniques": 6
+        },
+        "2026-12-22": {
+          "count": 10,
+          "uniques": 4
         }
+      },
+      "history": {
+        "2026-12-23": {
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 3,
+          "commits": 2,
+          "releases": 0,
+          "release_downloads": 0,
+          "contributors": 2,
+          "workflow_runs": 31,
+          "workflow_success": 22,
+          "workflow_failures": 9,
+          "workflow_seconds": 6983.0
+        }
+      },
+      "current": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 3,
+        "commits": 2,
+        "releases": 0,
+        "release_downloads": 0,
+        "contributors": 2,
+        "workflow_runs": 31,
+        "workflow_success": 22,
+        "workflow_failures": 9,
+        "workflow_seconds": 6983.0,
+        "language_bytes": {
+          "Rust": 118452
+        },
+        "size_kb": 373,
+        "default_branch": "main",
+        "archived": false,
+        "created_at": "2026-12-03T15:10:35Z",
+        "updated_at": "2026-12-03T15:10:47Z"
       }
     },
     {
@@ -1621,6 +2245,10 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 7,
+          "uniques": 1
         }
       },
       "clones": {
@@ -1679,7 +2307,93 @@
         "2026-12-21": {
           "count": 7,
           "uniques": 6
+        },
+        "2026-12-22": {
+          "count": 5,
+          "uniques": 2
         }
+      },
+      "history": {
+        "2026-12-23": {
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 1,
+          "commits": 0,
+          "releases": 0,
+          "release_downloads": 0,
+          "contributors": 3,
+          "workflow_runs": 88,
+          "workflow_success": 77,
+          "workflow_failures": 2,
+          "workflow_seconds": 334940487.0
+        }
+      },
+      "current": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 1,
+        "commits": 0,
+        "releases": 0,
+        "release_downloads": 0,
+        "contributors": 3,
+        "workflow_runs": 88,
+        "workflow_success": 77,
+        "workflow_failures": 2,
+        "workflow_seconds": 334940487.0,
+        "language_bytes": {
+          "JavaScript": 102829,
+          "CSS": 42413,
+          "HTML": 20122
+        },
+        "size_kb": 381,
+        "default_branch": "main",
+        "archived": false,
+        "created_at": "2026-08-23T13:31:17Z",
+        "updated_at": "2026-10-31T11:12:50Z"
+      }
+    },
+    {
+      "name": "Wand-Enhancer",
+      "url": "https://github.com/vwtfafa/Wand-Enhancer",
+      "views": {},
+      "clones": {},
+      "history": {
+        "2026-12-23": {
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 0,
+          "commits": 0,
+          "releases": 0,
+          "release_downloads": 0,
+          "contributors": 0,
+          "workflow_runs": 0,
+          "workflow_success": 0,
+          "workflow_failures": 0,
+          "workflow_seconds": 0
+        }
+      },
+      "current": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "commits": 0,
+        "releases": 0,
+        "release_downloads": 0,
+        "contributors": 0,
+        "workflow_runs": 0,
+        "workflow_success": 0,
+        "workflow_failures": 0,
+        "workflow_seconds": 0,
+        "language_bytes": {},
+        "size_kb": 2496,
+        "default_branch": "master",
+        "archived": false,
+        "created_at": "2026-10-03T12:27:56Z",
+        "updated_at": "2026-11-18T19:16:10Z"
       }
     },
     {
@@ -1741,6 +2455,10 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "clones": {
@@ -1799,95 +2517,297 @@
         "2026-12-21": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-22": {
+          "count": 0,
+          "uniques": 0
         }
+      },
+      "history": {
+        "2026-12-23": {
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 0,
+          "commits": 0,
+          "releases": 0,
+          "release_downloads": 0,
+          "contributors": 2,
+          "workflow_runs": 0,
+          "workflow_success": 0,
+          "workflow_failures": 0,
+          "workflow_seconds": 0
+        }
+      },
+      "current": {
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 0,
+        "commits": 0,
+        "releases": 0,
+        "release_downloads": 0,
+        "contributors": 2,
+        "workflow_runs": 0,
+        "workflow_success": 0,
+        "workflow_failures": 0,
+        "workflow_seconds": 0,
+        "language_bytes": {
+          "Rust": 9709631,
+          "Python": 33820,
+          "C++": 17258,
+          "PowerShell": 6803,
+          "Batchfile": 267
+        },
+        "size_kb": 7308,
+        "default_branch": "main",
+        "archived": false,
+        "created_at": "2026-11-26T16:11:07Z",
+        "updated_at": "2026-11-26T16:11:07Z"
       }
     }
   ],
   "private_repo_count": 6,
   "private_aggregate": {
     "2026-12-22": {
-      "views": 0,
-      "unique_views": 0,
-      "clones": 0,
-      "unique_cloners": 0
+      "views": 60,
+      "unique_views": 1,
+      "clones": 27,
+      "unique_cloners": 3,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "commits": 0,
+      "releases": 0,
+      "release_downloads": 0,
+      "contributors": 0,
+      "workflow_runs": 0,
+      "workflow_success": 0,
+      "workflow_failures": 0,
+      "workflow_seconds": 0
     },
     "2026-12-21": {
       "views": 0,
       "unique_views": 0,
       "clones": 6,
-      "unique_cloners": 1
+      "unique_cloners": 1,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "commits": 0,
+      "releases": 0,
+      "release_downloads": 0,
+      "contributors": 0,
+      "workflow_runs": 0,
+      "workflow_success": 0,
+      "workflow_failures": 0,
+      "workflow_seconds": 0
     },
     "2026-12-20": {
       "views": 42,
       "unique_views": 1,
       "clones": 22,
-      "unique_cloners": 3
+      "unique_cloners": 3,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "commits": 0,
+      "releases": 0,
+      "release_downloads": 0,
+      "contributors": 0,
+      "workflow_runs": 0,
+      "workflow_success": 0,
+      "workflow_failures": 0,
+      "workflow_seconds": 0
     },
     "2026-12-19": {
       "views": 640,
       "unique_views": 1,
       "clones": 163,
-      "unique_cloners": 4
+      "unique_cloners": 4,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "commits": 0,
+      "releases": 0,
+      "release_downloads": 0,
+      "contributors": 0,
+      "workflow_runs": 0,
+      "workflow_success": 0,
+      "workflow_failures": 0,
+      "workflow_seconds": 0
     },
     "2026-12-18": {
       "views": 135,
       "unique_views": 2,
       "clones": 75,
-      "unique_cloners": 5
+      "unique_cloners": 5,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "commits": 0,
+      "releases": 0,
+      "release_downloads": 0,
+      "contributors": 0,
+      "workflow_runs": 0,
+      "workflow_success": 0,
+      "workflow_failures": 0,
+      "workflow_seconds": 0
     },
     "2026-12-17": {
       "views": 0,
       "unique_views": 0,
       "clones": 6,
-      "unique_cloners": 2
+      "unique_cloners": 2,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "commits": 0,
+      "releases": 0,
+      "release_downloads": 0,
+      "contributors": 0,
+      "workflow_runs": 0,
+      "workflow_success": 0,
+      "workflow_failures": 0,
+      "workflow_seconds": 0
     },
     "2026-12-16": {
       "views": 0,
       "unique_views": 0,
       "clones": 4,
-      "unique_cloners": 1
+      "unique_cloners": 1,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "commits": 0,
+      "releases": 0,
+      "release_downloads": 0,
+      "contributors": 0,
+      "workflow_runs": 0,
+      "workflow_success": 0,
+      "workflow_failures": 0,
+      "workflow_seconds": 0
     },
     "2026-12-15": {
       "views": 2,
       "unique_views": 1,
       "clones": 13,
-      "unique_cloners": 2
+      "unique_cloners": 2,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "commits": 0,
+      "releases": 0,
+      "release_downloads": 0,
+      "contributors": 0,
+      "workflow_runs": 0,
+      "workflow_success": 0,
+      "workflow_failures": 0,
+      "workflow_seconds": 0
     },
     "2026-12-14": {
       "views": 0,
       "unique_views": 0,
       "clones": 6,
-      "unique_cloners": 2
+      "unique_cloners": 2,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "commits": 0,
+      "releases": 0,
+      "release_downloads": 0,
+      "contributors": 0,
+      "workflow_runs": 0,
+      "workflow_success": 0,
+      "workflow_failures": 0,
+      "workflow_seconds": 0
     },
     "2026-12-13": {
       "views": 0,
       "unique_views": 0,
       "clones": 14,
-      "unique_cloners": 2
+      "unique_cloners": 2,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "commits": 0,
+      "releases": 0,
+      "release_downloads": 0,
+      "contributors": 0,
+      "workflow_runs": 0,
+      "workflow_success": 0,
+      "workflow_failures": 0,
+      "workflow_seconds": 0
     },
     "2026-12-12": {
       "views": 0,
       "unique_views": 0,
       "clones": 18,
-      "unique_cloners": 4
+      "unique_cloners": 4,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "commits": 0,
+      "releases": 0,
+      "release_downloads": 0,
+      "contributors": 0,
+      "workflow_runs": 0,
+      "workflow_success": 0,
+      "workflow_failures": 0,
+      "workflow_seconds": 0
     },
     "2026-12-11": {
       "views": 6,
       "unique_views": 1,
       "clones": 13,
-      "unique_cloners": 3
+      "unique_cloners": 3,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "commits": 0,
+      "releases": 0,
+      "release_downloads": 0,
+      "contributors": 0,
+      "workflow_runs": 0,
+      "workflow_success": 0,
+      "workflow_failures": 0,
+      "workflow_seconds": 0
     },
     "2026-12-10": {
       "views": 17,
       "unique_views": 1,
       "clones": 55,
-      "unique_cloners": 6
+      "unique_cloners": 6,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "commits": 0,
+      "releases": 0,
+      "release_downloads": 0,
+      "contributors": 0,
+      "workflow_runs": 0,
+      "workflow_success": 0,
+      "workflow_failures": 0,
+      "workflow_seconds": 0
     },
     "2026-12-09": {
       "views": 0,
       "unique_views": 0,
-      "clones": 12,
-      "unique_cloners": 3
+      "clones": 24,
+      "unique_cloners": 6
     },
     "2026-12-08": {
       "views": 108,
@@ -1898,8 +2818,8 @@
     "2026-11-26": {
       "views": 0,
       "unique_views": 0,
-      "clones": 4,
-      "unique_cloners": 2
+      "clones": 6,
+      "unique_cloners": 3
     },
     "2026-11-27": {
       "views": 0,
@@ -1966,6 +2886,159 @@
       "unique_views": 0,
       "clones": 0,
       "unique_cloners": 0
+    },
+    "2026-12-23": {
+      "views": 0,
+      "unique_views": 0,
+      "clones": 0,
+      "unique_cloners": 0,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "commits": 0,
+      "releases": 0,
+      "release_downloads": 0,
+      "contributors": 0,
+      "workflow_runs": 0,
+      "workflow_success": 0,
+      "workflow_failures": 0,
+      "workflow_seconds": 0
+    }
+  },
+  "metrics_history": {
+    "2026-12-23": {
+      "public": {
+        "views": 0,
+        "unique_views": 0,
+        "clones": 0,
+        "unique_cloners": 0,
+        "stars": 0,
+        "forks": 3,
+        "watchers": 0,
+        "open_issues": 43,
+        "commits": 29,
+        "releases": 31,
+        "release_downloads": 109,
+        "contributors": 772,
+        "workflow_runs": 538,
+        "workflow_success": 457,
+        "workflow_failures": 56,
+        "workflow_seconds": 335042526.0
+      },
+      "private": {
+        "views": 0,
+        "unique_views": 0,
+        "clones": 0,
+        "unique_cloners": 0,
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "open_issues": 24,
+        "commits": 28,
+        "releases": 1,
+        "release_downloads": 0,
+        "contributors": 126,
+        "workflow_runs": 315,
+        "workflow_success": 184,
+        "workflow_failures": 32,
+        "workflow_seconds": 1379569.0
+      },
+      "languages": {
+        "Java": 1479857,
+        "C++": 80145122,
+        "CMake": 481034,
+        "JavaScript": 146395,
+        "Python": 1595796,
+        "Batchfile": 4027,
+        "Luau": 606418,
+        "HTML": 385752,
+        "TypeScript": 499377,
+        "Kotlin": 1463722,
+        "PLpgSQL": 6567,
+        "CSS": 65252,
+        "GLSL": 138310,
+        "Nix": 3945,
+        "C": 40764,
+        "HLSL": 45558548,
+        "Rust": 22129158,
+        "Shell": 109507,
+        "Go": 144991,
+        "NASL": 75972,
+        "Assembly": 23497,
+        "PowerShell": 14067,
+        "Perl": 5666,
+        "Dockerfile": 687,
+        "mcfunction": 4407,
+        "C#": 22135922
+      },
+      "repositories": 22
+    }
+  },
+  "current": {
+    "public": {
+      "views": 0,
+      "unique_views": 0,
+      "clones": 0,
+      "unique_cloners": 0,
+      "stars": 0,
+      "forks": 3,
+      "watchers": 0,
+      "open_issues": 43,
+      "commits": 29,
+      "releases": 31,
+      "release_downloads": 109,
+      "contributors": 772,
+      "workflow_runs": 538,
+      "workflow_success": 457,
+      "workflow_failures": 56,
+      "workflow_seconds": 335042526.0
+    },
+    "private": {
+      "views": 0,
+      "unique_views": 0,
+      "clones": 0,
+      "unique_cloners": 0,
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 24,
+      "commits": 28,
+      "releases": 1,
+      "release_downloads": 0,
+      "contributors": 126,
+      "workflow_runs": 315,
+      "workflow_success": 184,
+      "workflow_failures": 32,
+      "workflow_seconds": 1379569.0
+    },
+    "languages": {
+      "Java": 1479857,
+      "C++": 80145122,
+      "CMake": 481034,
+      "JavaScript": 146395,
+      "Python": 1595796,
+      "Batchfile": 4027,
+      "Luau": 606418,
+      "HTML": 385752,
+      "TypeScript": 499377,
+      "Kotlin": 1463722,
+      "PLpgSQL": 6567,
+      "CSS": 65252,
+      "GLSL": 138310,
+      "Nix": 3945,
+      "C": 40764,
+      "HLSL": 45558548,
+      "Rust": 22129158,
+      "Shell": 109507,
+      "Go": 144991,
+      "NASL": 75972,
+      "Assembly": 23497,
+      "PowerShell": 14067,
+      "Perl": 5666,
+      "Dockerfile": 687,
+      "mcfunction": 4407,
+      "C#": 22135922
     }
   }
 }
